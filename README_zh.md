@@ -87,6 +87,8 @@ uv pip install -r requirements.txt
 ### 浏览器自动化工具（可选）
 ```bash
 playwright install
+npm install @playwright/test                                              ║
+npx playwright install
 ```
 
 ## 配置说明
